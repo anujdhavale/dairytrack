@@ -1,0 +1,6 @@
+{
+  "name": "DairyTrack",
+  "description": "A comprehensive dairy management system to track daily milk deliveries, manage customer accounts, and generate monthly billing reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
